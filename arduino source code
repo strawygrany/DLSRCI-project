@@ -1,0 +1,20 @@
+const int SENSOR_A0 = A0;
+const int SENSOR_A1 = A1;
+
+void setup() {
+  Serial.begin(9600);
+}
+
+void loop() {
+  int readingA0 = analogRead(SENSOR_A0);
+  int readingA1 = analogRead(SENSOR_A1);
+
+  // Send timestamp and raw sensor readings
+  Serial.print(millis());
+  Serial.print(",");
+  Serial.print(readingA0);
+  Serial.print(",");
+  Serial.println(readingA1);
+
+  delay(100);
+}
