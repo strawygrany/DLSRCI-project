@@ -9,7 +9,7 @@ import matplotlib.pyplot as plt
 # EXPERIMENTAL PARAMETERS
 # ==========================================
 
-PORT = "/dev/cu.usbsxial-1120"  # Verify your Arduino port
+PORT = "/dev/cu.usbserial-1120"  # Verify your Arduino port
 BAUD_RATE = 9600
 
 THRESHOLD_A0 = 281
